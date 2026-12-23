@@ -77,15 +77,3 @@ docker build -t regex-chamados .
 docker run --rm regex-chamados "Chamado CH-2048 fechado"
 ```
 
-## Revisão e limitações
-
-- Os testes cobrem os requisitos descritos, mas não substituem a revisão da especificação caso as regras de identificadores mudem.
-- A regex é pequena e usa quantificadores de largura fixa; não há padrões ambíguos com backtracking excessivo. A validação opera sobre os candidatos encontrados.
-- Esta solução é para identificadores em texto, não para interpretar estruturas aninhadas como HTML. Para isso, use um parser apropriado.
-- Uma validação simples de formato não confirma se o chamado existe ou está autorizado.
-- Os exemplos são sintéticos; não envie dados pessoais ou registros reais a ferramentas de IA.
-- **Declaração de uso de IA:** uma ferramenta de IA foi usada como apoio à implementação e documentação. A expressão foi refinada a partir dos contraexemplos e conferida pelos testes automatizados; o estudante deve revisar o código e seguir as regras de autoria da disciplina.
-
-## Referência
-
-Estrutura e execução via Docker inspiradas no [projeto da Avaliação 2 da mesma disciplina](https://github.com/rioribeiro/2026-2-Bimestre-2-Avaliacao-2).
